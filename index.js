@@ -1,15 +1,17 @@
-const suhuCelcius = 30
+const suhuCelcius = 25;
+const target = "kelvin";
 
 const hasilKonversi = {
     dataKonversi: {
-        celcius: suhuCelcius ,
+        celcius: suhuCelcius,
         fahrenheit: (suhuCelcius * 9) / 5 + 32,
-        kelvin: suhuCelcius+ 273.15,
-        reamur: (suhuCelcius* 4) /5
+        kelvin: suhuCelcius + 273.15,
+        reamur: (suhuCelcius * 4) / 5
     }
-}
+};
 
-console.log(hasilKonversi.dataKonversi.celcius)
-console.log(hasilKonversi.dataKonversi.fahrenheit)
-console.log(hasilKonversi.dataKonversi.kelvin)
-console.log(hasilKonversi.dataKonversi.reamur)
+if (hasilKonversi.dataKonversi[target] !== undefined) {
+    console.log(hasilKonversi.dataKonversi[target]);
+} else {
+    console.log("temperatur tidak sesuai");
+}
