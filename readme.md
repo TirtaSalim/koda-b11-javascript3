@@ -7,7 +7,7 @@ flowchart TD
     D --> E["hasilKonversi.dataKonversi.kelvin"]
     E --> F["hasilKonversi.dataKonversi.reamur"]
     F --> H{"hasilKonversi.dataKonversi[target] !== undefined?"}
-    H -- "Ya" --> I[/"hasilKonversi.dataKonversi[target] (298.15)"/]
+    H -- "Ya" --> I[/"hasilKonversi.dataKonversi[target]"/]
     H -- "Tidak" --> J[/"'temperatur tidak sesuai'"/]
     I --> K(((Selesai)))
     J --> K
