@@ -1,7 +1,7 @@
 ```mermaid
 
 flowchart TD
-    A((Mulai)) --> B[/"C = 25"/]
+    A((Mulai)) --> B[/"C"/]
     B --> C[/" target = Kelvin"/]
     C --> D["hasilKonversi.dataKonversi.fahrenheit"]
     D --> E["hasilKonversi.dataKonversi.kelvin"]
